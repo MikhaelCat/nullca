@@ -26,7 +26,7 @@
 [![Diff](https://img.shields.io/badge/Diff-Side--by--Side_Engine-purple.svg?style=flat-square)](#-side-by-side--unified-packet-diff-engine)
 [![IPC](https://img.shields.io/badge/IPC-Unix_Socket_Streaming-cyan.svg?style=flat-square)](#-unix-domain-socket-ipc-streaming)
 [![Export](https://img.shields.io/badge/Export-cURL_|_HAR_1.2_|_PCAP--NG-lightgrey.svg?style=flat-square)](#-copy-as-curl--har-12-export)
-[![License](https://img.shields.io/badge/License-MIT-black.svg?style=flat-square)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved%20%7C%20No--AI-red.svg?style=flat-square)](LICENSE)
 
 [Why nullca?](#-why-nullca) • [Key Features](#-key-features) • [Architecture](#-architecture) • [Documentation (docs/)](docs/) • [Spawn & Trace](#-spawn--trace-mode) • [Interactive Cockpit](#-interactive-terminal-cockpit) • [Packet Diff](#-side-by-side--unified-packet-diff-engine) • [Live Replay](#-live-request-replay--tampering) • [IPC Streaming](#-unix-domain-socket-ipc-streaming) • [Benchmarks](#-benchmarks) • [CLI Reference](#-cli-reference)
 
@@ -448,4 +448,4 @@ Attaching uprobes requires `CAP_SYS_ADMIN` or root privileges on Linux. Do not a
 
 ## 📄 License
 
-Licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
+**All Rights Reserved — No unauthorized forking, copying, modification, redistribution, or AI/ML training/scraping** without explicit written permission from [MikhaelCat](https://github.com/MikhaelCat). See [`LICENSE`](LICENSE) (including EU DSM Directive Art. 4(3) TDM opt-out).
